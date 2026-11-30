@@ -144,6 +144,8 @@ function saveWindow(num) {
         windows[num].innerHTML += "<iframe src=\"https://streaming.swankmp.net/msuspartans\" frameborder=\"0\"></iframe>"
     } else if (preset == "l") {
         windows[num].innerHTML += "<iframe class=\"auto-reload\" src=\"https://g1.ipcamlive.com/player/player.php?alias=61fac12eabc0a&skin=white&autoplay=1&mute=1\" frameborder=\"0\"></iframe>"
+    } else if (preset == "c") {
+        windows[num].innerHTML += "<iframe src=\"https://radar.cloudflare.com/embed/TrafficCountriesGeoDistribution?theme=dark&metric=TOTAL_BYTES&ref=%2Ftraffic\" frameborder=\"0\"></iframe>"
     }
 
     SaveWindows()
